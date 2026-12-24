@@ -1,8 +1,5 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  // Fully static site — deploys cleanly on Vercel or any static host.
-  output: "export",
-};
+const nextConfig: NextConfig = {};
 
 export default nextConfig;
